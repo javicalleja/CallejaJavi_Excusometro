@@ -2,21 +2,25 @@
 
 body {
     margin: 0;
-    background-color: iceblue;
+    background-color: white;
     font-family: 'Merriweather', sans-serif;
 }
 
 h1 {
     color: rgb(239, 67, 255);
     font-size: 4em;
+    font-family: 'Chewy', cursive;
+
 }
 
 h2 {
     color: rgb(238, 124, 219);
+    font-family: 'Chewy', cursive;
+
 }
 
 p {
-    line-height: 1,5;
+    line-height: 1.5;
     color: darkslategray;
     font-size: 18px;
 }
@@ -61,25 +65,32 @@ nav a:hover{
 }
 
 main {
-    width: 90%;
-    max-width: 56rem;
+    width: 60%;
+    max-width: 75rem;
     padding: 2.5em 0;
-    margin: auto;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 
 section {
     background-color: ghostwhite;
     padding: 20px;
-    margin-bottom: 20px;
+    margin: 0 auto 1.5em;
     border-radius: 10px;
-    width: 60%;
+    width: 100%;
+    box-sizing: border-box;
 }
 .excusa{
     background-color: #906c88;
     padding: 20px;
     margin-bottom: 16px;
 }
-
+.excusa a {
+    color: white;
+}
+.excusa a:hover {
+    color: rgb(238, 124, 219)   ;
+}
 .excusa h3{
     color: white;
     margin-top: 0;
@@ -100,16 +111,39 @@ section {
 #estado-del-sistema p{
     color: white;
 }
-
-footer p{
+footer {
+    width: 100%;
+    min-height: 165px;
+    box-sizing: border-box;
     background: linear-gradient(to bottom, white, rgb(246, 197, 238)50%);
-    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    font-size: 12px;
-    font-weight: bold;
+    padding: 1.5em;
+    margin-top: 2em;
 }
 
-/*.atento{
+footer p {
+    font-size: 14px;
+    margin: 0 0 1.5em;
+    font-weight: bold;
+
+}
+
+footer a {
+    color: #96358d;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/*.atentos{
     background-color: cecbcc;
     padding: 1em;
     margin: 1.5 em 0;
@@ -117,8 +151,17 @@ footer p{
     border-width: 0.15em;
     border style: solid;
 }*/
-.atentos img{
+.atentos {
+    background-color: #906c88;
+    color: white;
+    padding: 1em;
+    margin: 0;
+    border-radius: 8px;
+}
+.atentos img {
     max-width: 100%;
+    height: 280px;
+    object-fit: cover;
     display: block;
 }
 
@@ -129,22 +172,23 @@ img{
 .atentos figcaption{
     margin-top: 0.5em;
     font-size: 0.9em;
-    font.weight: bold;
+    font-weight: bold;
 }
 
 .expediente-header{
-   background-image: url("img/tengoqueañadirfoto.jpg");
+   background-image: url("img/fondocabecera.jpg");
    background-size: cover;
    background-position: center;
 }
+
 .expediente-header h1{
-    color: black;
+    color: white;
 }
-.expediente-header h2{
-    color: black;
+.expediente-header p{
+    color: white;
 }
 .expediente .volver a{
-    color: white;
+    color: black;
     text-decoration: none;
     margin: 0 20px;
     font-weight: 700;
@@ -155,7 +199,7 @@ img{
     text-align: left;
 }
 .expediente .volver a:hover{
-    color: black
+    color: rgb(238, 124, 219)
 }
 
 .panel-estado{
@@ -170,7 +214,7 @@ img{
     background-color: rgb(242, 244, 242);
     color: black;
     padding: 1em;
-    margin-bottom: 0.75 em;
+    margin-bottom: 0.75em;
     border: 0.15em solid rgb(238, 124, 219);
     /* width: 100%; */
     flex: 1;
@@ -191,9 +235,10 @@ img{
     border: 0.1em solid rgb(109, 108, 108);
 }
 
+
 .nivel-credibilidad {
     display: inline-block;
-    background-color: rgb(6, 241, 6);
+    background-color: crimson;
     color: white;
     padding: .3em .6em;
     margin-left: .3em;
@@ -203,10 +248,6 @@ img{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1em;
-}
-
-.expediente-header {
-    position: relative;
 }
 
 .sello-clasificado {
@@ -264,7 +305,7 @@ input:focus, textarea:focus, select:focus {
 }
 
 fieldset.campo {
-    border: .12em solid black;
+    border: 0.12em solid rgb(238, 124, 219);
     padding: 1em;
 }
 
@@ -287,7 +328,7 @@ fieldset.campo label {
 @media (max-width: 48rem) {
     
     body {
-        padding-bottom: em;
+        padding-bottom: 1.5em;
     }
     .panel-estado {
         flex-direction: column;
